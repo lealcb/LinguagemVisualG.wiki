@@ -1,4 +1,5 @@
-`algoritmo "Juros Simples"
+#+BEGIN_QUOTE
+algoritmo "Juros Simples"
 var
 j:real
 c: real
@@ -17,8 +18,41 @@ j <- c*(1+i*t)
 tj <- j-c
 Escreval("Valor Futuro será de : ", j)
 Escreva("O Valor do Juros pago será: ", tj)
+#+END_QUOTE 
 
 
 
 
 fimalgoritmo`
+
+***
+@Edit 14/11
+
+algoritmo "Juros Simples"
+var
+j:real
+c: real
+i: real
+t: real
+tj: real
+
+conversori: real
+m_em_anos: real
+inicio
+escreval("Capital aplicado")
+leia(c)
+escreval("Tempo em meses:")
+leia(t)
+escreval("Taxa de Juros:")
+leia(i)
+i <- i/100
+j <- c*(1+i*t)
+tj <- j-c
+conversori <- i*100
+
+
+Escreval("O Capital Aplicado é de : R$", c)
+Escreval("O tempo aplicado é de:",t," Meses")
+Escreval("A taxa de juros é de:",conversori,"%")
+Escreval("Valor Futuro será de : R$", j)
+Escreva("O Valor do Juros pago será: R$", tj)
